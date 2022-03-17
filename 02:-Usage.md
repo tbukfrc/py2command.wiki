@@ -1,4 +1,4 @@
-py2command doesn't usually care about where you put commands, with the exception of the end_code() command. Here is a general setup for a python command script:
+py2command usually doesnt care about where you put commands, with the exception of the end_code() command. Here is a general setup for a python command script:
 
 ```py
 import py2command as p2c
